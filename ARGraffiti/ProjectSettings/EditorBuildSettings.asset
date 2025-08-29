@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: e9099df41de212a46ae73c1ba0215ed1
+  - enabled: 1
+    path: Assets/Scenes/DirectlySpawn.unity
+    guid: 9427fa4c36d4e7b48a105a5e6a52be92
+  - enabled: 1
+    path: Assets/Scenes/SimpleSnap.unity
+    guid: 7444dac994de2bd4e99cca3fee55f3b4
+  - enabled: 1
+    path: Assets/Scenes/Snap.unity
+    guid: 4f02fb6af56d3a846971d8a0ed572a77
+  - enabled: 1
+    path: Assets/Scenes/FreeDraw.unity
+    guid: 6667c1c0af100c6469e8d57950e9aea7
+  - enabled: 1
+    path: Assets/Scenes/SpraySpawn.unity
+    guid: 7adb22f167857b140a279354b353782d
+  - enabled: 1
+    path: Assets/Scenes/SimpleMineCraft.unity
+    guid: b5440eaf2c3b89c49a61a4b2134f3bb1
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 8c34c08364f272641a24594cbae6329c,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 6f516a05f69933a438666c20a320160a,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: de4e946a3d2f23b4997dbf6cb8fff170,
+      type: 2}
